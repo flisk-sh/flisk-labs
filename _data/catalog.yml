@@ -17,7 +17,7 @@
 - title: flisk
   section: Start here
   classification: Official
-  url: https://github.com/flisk-sh/flisk
+  url: https://github.com/flisk-sh/flisk-cli
   description: the main public monorepo for the CLI, Tilt engine, and service
     discovery. **Official**
   lab_ids:
@@ -26,7 +26,7 @@
 - title: CLI quick start and command overview
   section: Core framework and releases
   classification: Official
-  url: https://github.com/flisk-sh/flisk#quick-start
+  url: https://github.com/flisk-sh/flisk-cli#quick-start
   description: install Flisk, create a project, scaffold a resource, and run a
     stack. **Official**
   lab_ids:
@@ -72,7 +72,7 @@
 - title: Changelog
   section: Core framework and releases
   classification: Official
-  url: https://github.com/flisk-sh/flisk/releases
+  url: https://github.com/flisk-sh/flisk-cli/releases
   description: notable CLI and framework changes. **Official**
   lab_ids:
     - 03-backend
@@ -93,39 +93,39 @@
 - title: Core repository docs
   section: Documentation and reference
   classification: Official
-  url: https://github.com/flisk-sh/flisk/tree/main/docs
+  url: https://github.com/flisk-sh/flisk-cli/tree/main/docs
   description: detailed framework documentation. **Official**
   lab_ids: []
 - title: Contributing to flisk
   section: Documentation and reference
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/.github/CONTRIBUTING.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/.github/CONTRIBUTING.md
   description: development setup and contribution workflow. **Official**
   lab_ids: []
 - title: MCP guide
   section: Documentation and reference
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/docs/mcp.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/docs/mcp.md
   description: scaffold a Model Context Protocol server as a resource that `flisk
     up` starts like any other service. **Official**
   lab_ids: []
 - title: Bring-your-own (BYO) guide
   section: Documentation and reference
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/docs/byo.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/docs/byo.md
   description: wrap an existing service with Flisk orchestration without
     generating application code. **Official**
   lab_ids: []
 - title: WSL2 guide
   section: Documentation and reference
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/docs/wsl2.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/docs/wsl2.md
   description: run Flisk on Windows through WSL2. **Official**
   lab_ids: []
 - title: Honest comparison
   section: Documentation and reference
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/docs/compare-honest.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare-honest.md
   description: where Flisk fits next to Compose and Kubernetes, and where it does
     not. **Official**
   lab_ids: []
@@ -1049,7 +1049,7 @@
 - title: Bring-your-own guide
   section: Migrate an existing app
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/docs/byo.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/docs/byo.md
   description: wrap an existing service with Flisk orchestration. **Official**
   lab_ids: []
 - title: fliskos
@@ -1391,7 +1391,7 @@
 - title: Feature reference
   section: Development, deployment, and observability
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/docs/FEATURES.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/docs/FEATURES.md
   description: project and resource features, including monitoring, ELK, Debezium
     CDC, and local registry options. **Official**
   lab_ids: []
@@ -1405,7 +1405,7 @@
 - title: Security policy
   section: Security and identity
   classification: Official
-  url: https://github.com/flisk-sh/flisk/blob/main/.github/SECURITY.md
+  url: https://github.com/flisk-sh/flisk-cli/blob/main/.github/SECURITY.md
   description: responsible vulnerability reporting for the core project. **Official**
   lab_ids: []
 - title: flisk-auth-queue-email-example
@@ -1424,24 +1424,24 @@
 - title: Current CLI extensions
   section: Extensions and historical projects
   classification: Official
-  url: https://github.com/flisk-sh/flisk/tree/main/runtime/ext
+  url: https://github.com/flisk-sh/flisk-cli/tree/main/runtime/ext
   description: extension and IDE integration source maintained in the core
     monorepo. **Official**
   lab_ids: []
 - title: flisk-discovery
   section: Extensions and historical projects
   classification: Archived
-  url: https://github.com/flisk-sh/flisk
+  url: https://github.com/flisk-sh/flisk-cli
   description: "**Archived.** Earlier standalone service-discovery repository;
-    current development is in [flisk](https://github.com/flisk-sh/flisk)."
+    current development is in [flisk](https://github.com/flisk-sh/flisk-cli)."
   lab_ids: []
 - title: flisk-ext
   section: Extensions and historical projects
   classification: Archived
-  url: https://github.com/flisk-sh/flisk
+  url: https://github.com/flisk-sh/flisk-cli
   description: "**Archived.** Earlier extensions repository; use the current
     [flisk extension
-    documentation](https://github.com/flisk-sh/flisk/tree/main/runtime/ext) for current
+    documentation](https://github.com/flisk-sh/flisk-cli/tree/main/runtime/ext) for current
     work."
   lab_ids: []
 - title: flisk
@@ -1467,12 +1467,12 @@
 - title: Open an issue on flisk
   section: Community and contribution
   classification: Community
-  url: https://github.com/flisk-sh/flisk/issues
+  url: https://github.com/flisk-sh/flisk-cli/issues
   description: ask questions, report a bug, or suggest a framework improvement.
   lab_ids: []
 - title: Good first issues
   section: Community and contribution
   classification: Community
-  url: https://github.com/flisk-sh/flisk/labels/good%20first%20issue
+  url: https://github.com/flisk-sh/flisk-cli/labels/good%20first%20issue
   description: beginner-friendly ways to contribute to the core project.
   lab_ids: []
