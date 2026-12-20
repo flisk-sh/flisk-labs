@@ -28,7 +28,7 @@ jobs:
         with:
           ruby-version: '3.4'
           bundler-cache: true
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run sync:catalog
       - run: npm run sync:content
       - run: npm run generate:pages
