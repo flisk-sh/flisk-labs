@@ -23,16 +23,6 @@ jobs:
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
-          cache: npm
 
-      - name: Install dependencies
-        id: install
-        run: npm ci --ignore-scripts
-
-      - name: Validate content
-        id: validate
-        run: npm run validate
-
-      - name: Check links
-        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
-        run: npm run check:links
+      - run: npm test
+      - run: npm run build

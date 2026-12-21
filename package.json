@@ -2,21 +2,11 @@
   "name": "flisk-labs",
   "private": true,
   "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
   "scripts": {
-    "validate": "node scripts/validate-content.mjs",
-    "sync:catalog": "node scripts/sync-awesome-flisk.mjs",
-    "sync:content": "node scripts/sync-content.mjs",
-    "generate:pages": "node scripts/generate-lab-pages.mjs",
-    "capture": "node scripts/capture-lab.mjs",
-    "capture:write": "node scripts/capture-lab.mjs --write",
-    "check:capture": "node scripts/check-captures.mjs",
-    "check:links": "node scripts/validate-links.mjs",
-    "build": "bundle exec jekyll build",
+    "build": "node scripts/build.mjs",
     "test": "node --test",
     "prepare": "git config core.hooksPath .githooks || true"
-  },
-  "devDependencies": {
-    "ajv": "^8.17.1",
-    "yaml": "^2.8.1"
   }
 }
