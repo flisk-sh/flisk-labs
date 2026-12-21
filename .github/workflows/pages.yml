@@ -1,10 +1,8 @@
-name: Build and publish Practice & Learn AI
+name: Publish the redirects to Flisk Learn
 on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: '17 4 * * *'
 permissions: {}
 concurrency:
   group: pages
@@ -19,22 +17,14 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
-      - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1
-        with:
-          ruby-version: '3.4'
-          bundler-cache: true
-      - run: npm ci --ignore-scripts
-      - run: npm run sync:catalog
-      - run: npm run sync:content
-      - run: npm run generate:pages
-      - run: npm run validate
-      - run: npm run check:links
-      - run: bundle exec jekyll build
+      - run: npm test
+      - run: npm run build
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: _site

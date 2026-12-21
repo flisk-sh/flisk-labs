@@ -1,8 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Flisk Discussions
-    url: https://github.com/flisk-sh/flisk-cli/discussions
-    about: Ask questions or discuss lab ideas.
-  - name: Flisk Documentation
-    url: https://flisk.sh
-    about: Official documentation, guides, and quickstart.
+  - name: A problem in a lab
+    url: https://github.com/flisk-sh/learn/issues/new
+    about: The labs live in flisk-sh/learn now.
