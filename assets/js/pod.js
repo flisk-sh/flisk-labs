@@ -14,8 +14,10 @@
 
   const fleetKey = $('[data-pod-fleet-key]', root), provider = $('[data-pod-provider]', root), providerKey = $('[data-pod-provider-key]', root), status = $('[data-pod-status]', root);
   const hash = new URLSearchParams(location.hash.slice(1));
-  if (hash.get('fleet-key')) {
-    store('practice:fleet', hash.get('fleet-key'));
+  // Fleet keys look like fleet_<hex>; ignore anything else a crafted link puts in the hash.
+  const fromHash = hash.get('fleet-key');
+  if (fromHash && /^fleet_[\w-]{1,200}$/.test(fromHash)) {
+    store('practice:fleet', fromHash);
     history.replaceState(null, '', location.pathname + location.search);
     root.open = true;
   }
