@@ -11,6 +11,10 @@ npm test
 npm run build   # writes _site/
 ```
 
+## Privacy
+
+The moved page uses the typeface Flisk Sans. It loads from GitHub (raw.githubusercontent.com, stylesheet from flisk.si), so GitHub receives the visitor's IP address.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
