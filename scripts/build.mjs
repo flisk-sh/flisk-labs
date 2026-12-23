@@ -40,6 +40,12 @@ export const page = (path, to) => `<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>This page moved to Flisk Learn</title>
 <link rel="canonical" href="${to}">
+<link rel="stylesheet" href="https://flisk.si/assets/fonts/flisk-sans.css?v=1">
+<style>
+body{font:400 18px/1.5 "Flisk Sans",system-ui,sans-serif;letter-spacing:normal;max-width:36em;margin:4em auto;padding:0 16px}
+h1{font-weight:450;letter-spacing:-.016em}
+.note{margin-top:3em;font-size:14px;color:#555}
+</style>
 <script>
 ${target}
 let store = { length: 0 };
@@ -48,7 +54,7 @@ location.replace(target(${JSON.stringify(to)}, ${JSON.stringify(path === '/' ? P
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=${to}"></noscript>
 </head>
-<body style="font:18px/1.5 system-ui,sans-serif;max-width:36em;margin:4em auto;padding:0 16px"><h1>This page moved</h1><p><a href="${to}">Open it here</a></p></body>
+<body><h1>This page moved</h1><p><a href="${to}">Open it here</a></p><p class="note">The typeface Flisk Sans loads from GitHub (raw.githubusercontent.com, stylesheet from flisk.si), so GitHub receives your IP address.</p></body>
 </html>
 `;
 

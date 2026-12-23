@@ -28,3 +28,17 @@ test('the page works without JavaScript and names the new address to search engi
   assert.ok(html.includes(`<link rel="canonical" href="${LAB}">`));
   assert.ok(html.includes(`content="0; url=${LAB}"`));
 });
+test('every page kind links Flisk Sans, drops system-ui first stacks and tells visitors where the font loads from', () => {
+  const link = '<link rel="stylesheet" href="https://flisk.si/assets/fonts/flisk-sans.css?v=1">';
+  for (const [path, to] of [['/', 'https://learn.flisk.si/'], ['/labs/30-harness/', LAB], ['/catalog/', 'https://github.com/flisk-sh/awesome-flisk-framework'], ['/404', 'https://learn.flisk.si/']]) {
+    const html = page(path, to);
+    assert.ok(html.includes(link), path);
+    assert.ok(html.indexOf(link) < html.indexOf('<style>'), path);
+    assert.match(html, /font:400 18px\/1\.5 "Flisk Sans",system-ui/);
+    assert.ok(!html.includes('font:18px/1.5 system-ui'), path);
+    assert.match(html, /h1\{font-weight:450;letter-spacing:-\.016em\}/);
+    assert.ok(html.includes('GitHub receives your IP address'), path);
+    assert.ok(!/fonts\.(googleapis|gstatic)\.com/.test(html), path);
+    assert.ok(!html.includes('Content-Security-Policy'), path); // GitHub Pages sends no CSP; none is set here
+  }
+});
