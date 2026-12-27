@@ -2,6 +2,7 @@
 // sends the visitor to the same place on Learn, with the steps they finished in the # part, which no server receives.
 import { cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const LEARN = 'https://learn.flisk.si';
 const LABS = `01-installed 02-scaffold 03-backend 10-local-model 11-chat-api 12-compare-models 13-tool-loop 14-structured-output
@@ -59,11 +60,11 @@ location.replace(target(${JSON.stringify(to)}, ${JSON.stringify(path === '/' ? P
 `;
 
 if (process.argv[1] === import.meta.filename) {
-  const at = (p) => new URL(`../_site/${p}`, import.meta.url).pathname;
+  const at = (p) => fileURLToPath(new URL(`../_site/${p}`, import.meta.url));
   rmSync(at(''), { recursive: true, force: true });
   const files = [...redirects].map(([path, to]) => [`${path.slice(1)}index.html`, page(path, to)]);
   files.push(['404.html', page('/404', `${LEARN}/`)]);
   for (const [name, html] of files) { mkdirSync(dirname(at(name)), { recursive: true }); writeFileSync(at(name), html); }
-  cpSync(new URL('../CNAME', import.meta.url).pathname, at('CNAME'));
+  cpSync(fileURLToPath(new URL('../CNAME', import.meta.url)), at('CNAME'));
   console.log(`_site: ${files.length} pages`);
 }
